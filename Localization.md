@@ -51,5 +51,5 @@ var langmap = {
     "reset": "volver a empezar"
 }
 ```
-... will yeild this result:
-[image here]
+... will yeild this result:<br />
+![Localization sample](http://isb.contrivedexample.com/images/localexample.png)
