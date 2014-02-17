@@ -38,7 +38,7 @@ Next, you must provide some way to trigger a parsing of the widget. The return v
 <ol>
 <li>Provide a way to initiate the query, such as a button</li>
 <li>Call Parse on ISBjs</li>
-<li>Send parse the result to the server for processing</li>
+<li>Send the result of parsing to the server for processing</li>
 <li>Handle the returned data; for instance, display in a list or table</li>
 </ol>
 ```
