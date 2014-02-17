@@ -32,4 +32,4 @@ For example:
 </script>
 ```
 An example user-generated interface with the preceding minimum configuration might look like:
-![Minimum Configuration Example ](http://isb/contrivedexample.com/images/minconfig.PNG)
+![Minimum Configuration Example ](http://isb.contrivedexample.com/images/minconfig.PNG)
