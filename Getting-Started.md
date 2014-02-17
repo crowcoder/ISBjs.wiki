@@ -90,5 +90,5 @@ Next, you must provide some way to trigger a parsing of the widget. The return v
           }
   </script>
 ```
-### To work with a live example, debug and view the source please visit:
+### To work with a live demo, debug and view the source please visit:
 [http://isb.contrivedexample.com/Playground.html](http://isb.contrivedexample.com/Playground.html)
