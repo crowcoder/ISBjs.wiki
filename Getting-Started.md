@@ -33,3 +33,62 @@ For example:
 ```
 An example user-generated interface with the preceding minimum configuration might look like:
 ![Minimum Configuration Example ](http://isb.contrivedexample.com/images/minconfig.PNG)
+
+Next, you must provide some way to trigger a parsing of the widget. The return value of the parse function is an array of string that you can use in a dynamic linq to entities query (other parsings experimental at this time). You will utilize the first element of this array only (until support for parameters is added).
+<ol>
+<li>Provide a way to initiate the query, such as a button</li>
+<li>Call Parse on ISBjs</li>
+<li>Send parse the result to the server for processing</li>
+<li>Handle the returned data; for instance, display in a list or table</li>
+</ol>
+```
+        <div ng-controller="OrdersController">
+            <button id="parseBtn" ng-click="parseandquery();">Execute Query</button>
+            <table>
+                <thead>
+                    <tr>
+                        <th>OrderID</th>
+                        <th>CustomerID</th>
+                        <th>EmployeeID</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr ng-repeat="o in orders">
+                        <td>{{o.OrderID}}</td>
+                        <td>{{o.CustomerID}}</td>
+                        <td>{{o.EmployeeID}}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    ...
+    <script>
+    ...
+         //Send the query to your handler. For example, to send the query to a 
+         //web api controller named "Orders" via AngularJs:
+        function OrdersController($scope, $http) {
+            $scope.orders = [];
+            $scope.parseandquery = function () {
+                $scope.orders = [];
+                try {
+                    var linqresults = isb.parse("l2e").join(); //parse, and specifically ask for the Linq to Entities format "l2e"
+                    //the example web api expects x-www-form-urlencoded key "Query" with value of
+                    // the parse result. Your implementation may vary.
+                    $http.post('http://isb.contrivedexample.com/api/Orders',
+                        { "Query": linqresults[0] }).success(
+                            function (data, status, headers, config) {
+                                $scope.orders = data;
+                        }).error(function (data, status, headers, config) {
+                            alert(status);                        
+                        });
+                } catch (e) {
+                    alert(e.message);
+                }            
+              }        
+            }
+          }
+  </script>
+```
+### To work with a live example, debug and view the source please visit:
+[http://isb.contrivedexample.com/Playground.html](http://isb.contrivedexample.com/Playground.html)
