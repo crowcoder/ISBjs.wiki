@@ -3,7 +3,6 @@ The Isb constructor parameter has several fields for styling the UI. All generat
 Observe the configuration passed to the Isb constructor and an example of the resulting dom elements (the class names and class values are the same to make it easy to determine the class name/class value mapping):
 ```
             isb = new com.contrivedexample.isbjs.Isb({
-                "listClass": "listClass",
                 "listItemClass": "listItemClass",
                 "andOrLiClass": "andOrLiClass",				
                 "propSelClass": "propSelClass",
