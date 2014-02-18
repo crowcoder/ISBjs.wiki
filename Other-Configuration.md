@@ -1,5 +1,5 @@
 For localization, see this <br />
-For dom element styling, see this
+For dom element styling, see [this](https://github.com/crowcoder/ISBjs/wiki/Localization)
 
 In addition to the localization and styling configuration, the isb configuration object accepts the following fields: <br />
 
