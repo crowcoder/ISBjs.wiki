@@ -109,11 +109,8 @@ namespace IsbApi.Controllers
   {
     private readonly NorthwindContext nwCtx = new NorthwindContext();
 
-    public IEnumerable<Orders> Get()
-    {
-      return nwCtx.Orders;
-    }
-
+    //IsbQuery is a simple POCO that has one string property named "Query"
+    //to match up with the POST data in the ajax call above.
     public IEnumerable<Orders> Post([FromBody] IsbQuery l2eQuery)
     {
       var qry = nwCtx.Orders.AsQueryable();
