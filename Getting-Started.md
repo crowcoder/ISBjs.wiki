@@ -78,11 +78,13 @@ Next, you must provide some way to trigger a parsing of the widget. The return v
                     //the example web api expects x-www-form-urlencoded key "Query" with value of
                     // the parse result. Your implementation may vary.
                     $http.post('http://isb.contrivedexample.com/api/Orders',
-                        { "Query": linqresults }).success(
-                            function (data, status, headers, config) {
+                       {'Query' : document.querySelector("#dynLinq").value}).success(
+                           function (data, status, headers, config) {
                                 $scope.orders = data;
-                        }).error(function (data, status, headers, config) {
-                            alert(status);                        
+                                $scope.loading = false;
+                         }).error(function (data, status, headers, config) {
+                                     $scope.loading = false;
+                                     alert(status);
                         });
                 } catch (e) {
                     alert(e.message);
