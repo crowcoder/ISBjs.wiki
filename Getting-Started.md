@@ -63,6 +63,8 @@ Next, you must provide some way to trigger a parsing of the widget. The return v
         </div>
     </div>
     ...
+````
+```
     <script>
     ...
          //Send the query to your handler. For example, to send the query to a 
