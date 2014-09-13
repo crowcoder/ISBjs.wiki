@@ -20,14 +20,14 @@ For example:
         //It is in these dom elements that ISBjs will inject its UI
         isb = new com.contrivedexample.isbjs.Isb({"divName": "content", "ulName": "srchUL"});
 
-        //For each field you want to expose to the end user, add a filter property, providing\
+        //For each field you want to expose to the end user, add an array of filter properties, providing\
         //the display value, the actual field name to be used in the database query, the data type
         //and nullability. Nullability is only needed for dates that map to nullable DateTime? in
         //.net classes
-        isb.addFilterProperty({ "display": "OrderID", "value": "OrderID", "dataType": "number" });
-        isb.addFilterProperty({ "display": "CustomerID", "value": "CustomerID", "dataType": "text" });
-        isb.addFilterProperty({ "display": "OrderDate", "value": "OrderDate", "dataType": "date", "nullable": true });
-        // ... etc.
+        isb.addFilterProperty([
+             { "display": "OrderID", "value": "OrderID", "dataType": "number" },
+             { "display": "CustomerID", "value": "CustomerID", "dataType": "text" },
+             { "display": "OrderDate", "value": "OrderDate", "dataType": "date", "nullable": true }]);
     }
 </script>
 ```
