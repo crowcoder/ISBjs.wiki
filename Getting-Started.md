@@ -94,5 +94,38 @@ Next, you must provide some way to trigger a parsing of the widget. The return v
           }
   </script>
 ```
+And finally the WebApi Controller implementation. You can see the use of the System.Linq.Dynamic namespace and how the entity framework query simply takes a string in the Where clause:
+'''
+using com.crowcoder.isbjs;
+using IsbApi.Models;
+using System.Collections.Generic;
+using System.Linq;
+using System.Linq.Dynamic;
+using System.Web.Http;
+
+namespace IsbApi.Controllers
+{
+  public class OrdersController : ApiController
+  {
+    private readonly NorthwindContext nwCtx = new NorthwindContext();
+
+    public IEnumerable<Orders> Get()
+    {
+      return nwCtx.Orders;
+    }
+
+    public IEnumerable<Orders> Post([FromBody] IsbQuery l2eQuery)
+    {
+      var qry = nwCtx.Orders.AsQueryable();
+
+      if (l2eQuery != null)
+      {
+        qry = qry.Where(l2eQuery.Query);
+      }
+      return qry.ToList();
+    }
+  }
+}
+''''
 ### To work with a live demo, debug and view the source please visit:
 [http://isb.contrivedexample.com/Playground.html](http://isb.contrivedexample.com/Playground.html)
