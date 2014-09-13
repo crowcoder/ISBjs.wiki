@@ -95,7 +95,7 @@ Next, you must provide some way to trigger a parsing of the widget. The return v
   </script>
 ```
 And finally the WebApi Controller implementation. You can see the use of the System.Linq.Dynamic namespace and how the entity framework query simply takes a string in the Where clause:
-'''
+```
 using com.crowcoder.isbjs;
 using IsbApi.Models;
 using System.Collections.Generic;
@@ -126,6 +126,6 @@ namespace IsbApi.Controllers
     }
   }
 }
-''''
+````
 ### To work with a live demo, debug and view the source please visit:
 [http://isb.contrivedexample.com/Playground.html](http://isb.contrivedexample.com/Playground.html)
