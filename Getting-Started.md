@@ -1,7 +1,7 @@
 At the very minimum, the following elements and configuration are needed to display and make use of the ISBjs widget:
 <ol>
 <li>a div or other dom element to contain the button to begin or reset a search</li>
-<li>a ul to contain the dynamic search elements</li>
+<li>a &lt;ul&gt; to contain the dynamic search elements</li>
 <li>code to instantiate and configure ISBjs</li>
 <li>code to add the filters you want to expose to the end user</li>
 </ol>
