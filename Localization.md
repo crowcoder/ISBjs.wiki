@@ -52,4 +52,4 @@ var langmap = {
 }
 ```
 ... will yeild this result:<br />
-![Localization sample](http://isb.contrivedexample.com/images/localexample.png)
+![Localization sample](http://www.yardsaleseason.com/isb/images/localexample.png)
