@@ -32,7 +32,7 @@ For example:
 </script>
 ```
 An example user-generated interface with the preceding minimum configuration might look like:
-![Minimum Configuration Example ](http://isb.contrivedexample.com/images/minconfig.PNG)
+![Minimum Configuration Example ](http://www.yardsaleseason.com/isb/images/minconfig.PNG)
 
 Next, you must provide some way to trigger a parsing of the widget. The return value of the parse function is an array of string that you can use in a dynamic linq to entities query (other parsings experimental at this time). You will utilize the first element of this array only (until support for parameters is added).
 <ol>
