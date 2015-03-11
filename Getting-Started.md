@@ -125,4 +125,4 @@ namespace IsbApi.Controllers
 }
 ````
 ### To work with a live demo, debug and view the source please visit:
-[http://isb.contrivedexample.com/Playground.html](http://isb.contrivedexample.com/Playground.html)
+[http://yardsaleseason.com/isb/Playground.html](http://isb.contrivedexample.com/Playground.html)
